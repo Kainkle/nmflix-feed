@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "region": "US",
+  "foreign_policy": {
+    "crossover_movie_votes": 5000,
+    "crossover_recent_movie_votes": 3500,
+    "crossover_recent_year": 2020,
+    "crossover_tv_votes": 5000,
+    "crossover_min_rating": 7.2,
+    "crossover_min_movie_imdb": 7.5,
+    "crossover_min_tv_imdb": 7.8,
+    "max_non_en_per_row": 1
+  },
+  "rotation": {
+    "enabled": true,
+    "lead_pool": 18,
+    "temperature": 2.2
+  },
+  "planner": {
+    "max_non_en_per_row": 1,
+    "affinity_lift": 1.35,
+    "sample_pull": 2.4
+  },
+  "pinned_hero": null,
+  "blocked_keys": [],
+  "boosted_keys": {},
+  "featured_rows": []
+}
