@@ -28,6 +28,8 @@ jobs:
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: python tools/build.py --out docs --cache .cache
+      - name: publish under the names the apps read
+        run: for f in catalog rows popular anime_ids; do [ -f docs/$f.json ] && cp docs/$f.json docs/flix_$f.json; done
       - name: commit if changed
         run: |
           if [ -n "$(git status --porcelain docs/)" ]; then
